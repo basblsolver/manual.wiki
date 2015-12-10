@@ -1,0 +1,1 @@
+`BASBL` solver is still under active design and development and not feature complete or ready for consumption by anyone other than software developers.
