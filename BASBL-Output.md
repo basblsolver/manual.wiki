@@ -19,3 +19,5 @@ Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  ISP   L  Li    GAMS  BASBL
    Solution: F = 0.000, f = 0.000 at (x, y) = (0.000, 0.000)
 ================================================================================
 ```
+
+The output fields include the number of the current iteration (Iter), incumbent solution found so far: outer (Fopt) and inner (fopt) objective function values together with the solution point (Xopt, Yopt); the total numbers of solved (ILB), (IUB(k)),(LB(k)),(UB(k′)),(OVF(j)) subproblems to a specific iteration; the number of open (L) and inner open (Lin) nodes in the Branch-and-Sandwich tree; finally, the time columns show the CPU time reported by GAMS (General Algebraic Modeling System) [4], and the total sum spent on GAMS and running the main BASBL program.
