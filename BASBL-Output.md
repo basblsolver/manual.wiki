@@ -1,3 +1,6 @@
+[Termination messages](#Termination messages)
+
+
 The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https://github.com/basblsolver/test-problems/wiki/mb_1_1_08) using the outer tolerance 1e-3 and the inner tolerance 1e-5.
 
 ```
@@ -37,3 +40,17 @@ The output fields include:
    Lin            | Total number of inner open nodes in the Branch-and-Sandwich tree
    GAMS           | CPU time reported by GAMS solvers'
    BASBL          | the total sum spent on GAMS and running the main BASBL program
+
+#### Termination messages
+
+In addition to reporting nodeopt, upon termination, BARON will issue one of the following statements:
+
+*** Normal completion ***
+
+This is the most desirable termination status. The problem has been solved within tolerances in this case. If BARON returns a code of -3, then no feasible solution exists.
+
+*** Heuristic termination ***
+
+While global optimality is not guaranteed in this case, BARON will terminate with this message when (a) a feasible solution has been found and (b) the progress of lower/upper bounds satisfies the heuristic termination criterion set by the user through BARON's DeltaTerm option.
+
+*** User did not provide appropriate variable bounds ***
