@@ -20,7 +20,7 @@ Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  OVF   L  Li    GAMS  BASBL
 ================================================================================
 ```
 
-The output fields include 
+The output fields include:
 
    __Field__      | __Description__ | 
 ----------------- | ---------------- |
