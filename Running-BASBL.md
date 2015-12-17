@@ -1,6 +1,6 @@
 ### Software requirements
 
-In order to use `MINOTAUR/BASBL`, users will need to have a `MINOTAUR` installed (See [Minotaur_Download](https://wiki.mcs.anl.gov/minotaur/index.php/Minotaur_Download)).
+In order to use `MINOTAUR/BASBL`, users will need to have a `MINOTAUR` installed (See [Minotaur_Download](https://wiki.mcs.anl.gov/minotaur/index.php/Minotaur_Download)). `MINOTAUR` is completely open-source and provides interfaces for `AMPL` and classical `branch-and-bound` algorithms.
 
 ### `BASBL` solver's prerequisites
 
