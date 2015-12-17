@@ -1,10 +1,8 @@
-The log output below is obtained for the bilevel model mb_1_1_08 problem using outer tolerance  and relative optimality tolerances of 1e-6.
-
-BASBL solver’s iterational output screen obtained for mb 1 1 08 problem
+The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https://github.com/basblsolver/test-problems/wiki/mb_1_1_08) using the outer tolerance 1e-3 and the inner tolerance 1e-5.
 
 ```
 ================================================================================
-2015-12-18        Branch-And-Sandwich BiLevel solver: BASBL v1.0        00:27:35
+2015-12-18        Branch-And-Sandwich BiLevel solver: BASBL v0.1        00:27:35
 ================================================================================
 mb_1_1_05: Obj. val. and solution |   No of solved subp. | No of el.|  Time(s) |
 --------------------------------------------------------------------------------
