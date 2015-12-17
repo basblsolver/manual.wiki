@@ -6,7 +6,7 @@ The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https
 ================================================================================
 mb_1_1_05: Obj. val. and solution |   No of solved subp. | No of el.|  Time(s) |
 --------------------------------------------------------------------------------
-Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  ISP   L  Li    GAMS  BASBL
+Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  OVF   L  Li    GAMS  BASBL
 --------------------------------------------------------------------------------
    0    7.96   -0.50        (1,-1)     1   1   1   1    1   1   0    0.50   0.50
    1    7.96   -0.50        (1,-1)     3   3   3   2    3   2   0    1.15   1.18
@@ -20,4 +20,20 @@ Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  ISP   L  Li    GAMS  BASBL
 ================================================================================
 ```
 
-The output fields include the number of the current iteration (Iter), incumbent solution found so far: outer (Fopt) and inner (fopt) objective function values together with the solution point (Xopt, Yopt); the total numbers of solved (ILB), (IUB(k)),(LB(k)),(UB(k′)),(OVF(j)) subproblems to a specific iteration; the number of open (L) and inner open (Lin) nodes in the Branch-and-Sandwich tree; finally, the time columns show the CPU time reported by GAMS (General Algebraic Modeling System) [4], and the total sum spent on GAMS and running the main BASBL program.
+The output fields include 
+
+   __Field__      | __Description__ | 
+----------------- | ---------------- |
+    Iter          | The number of the current iteration
+    Fopt          | The outer objective value
+    fopt          | The inner objective value
+ (Xopt, Yopt)     | incumbent solution point
+    ILB           | Total number of solved Inner Lower Bounding subproblems
+    IUB           | Total number of solved Inner Upper Bounding subproblems
+     LB           | Total number of solved (outer) Lower Bounding subproblems
+     UB           | Total number of solved (outer) Upper Bounding subproblems
+    OVF           | Total number of solved Optimal Value Function subproblems
+     L            | Total number of open nodes in the Branch-and-Sandwich tree
+   Lin            | Total number of inner open nodes in the Branch-and-Sandwich tree
+   GAMS           | CPU time reported by GAMS solvers'
+   BASBL          | the total sum spent on GAMS and running the main BASBL program
