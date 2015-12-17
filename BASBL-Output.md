@@ -1,4 +1,4 @@
-[Termination messages](#Termination messages)
+[Termination messages](#termination messages)
 
 
 The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https://github.com/basblsolver/test-problems/wiki/mb_1_1_08) using the outer tolerance 1e-3 and the inner tolerance 1e-5.
