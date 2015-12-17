@@ -1,4 +1,4 @@
-**B**ranch-**A**nd-**S**andwich **B**i**L**evel solver `BASBL` is a [MINOTAUR](https://wiki.mcs.anl.gov/minotaur/index.php/MINOTAUR) solver for nonlinear bilevel problems (NLBP).
+**B**ranch-**A**nd-**S**andwich **B**i**L**evel solver `BASBL` is a [MINOTAUR](https://wiki.mcs.anl.gov/minotaur/index.php/MINOTAUR) solver for nonlinear bilevel problems.
 
 ----
 Solving _nonlinear_ bilevel problems to global optimality is a long-standing challenge in optimization theory. 
