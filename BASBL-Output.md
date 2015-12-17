@@ -41,7 +41,7 @@ The output fields include:
    GAMS           | CPU time reported by GAMS solvers'
    BASBL          | the total sum spent on GAMS and running the main BASBL program
 
-#### Termination messages
+# Termination messages
 
 In addition to reporting nodeopt, upon termination, BARON will issue one of the following statements:
 
