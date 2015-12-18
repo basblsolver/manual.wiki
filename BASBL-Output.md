@@ -1,9 +1,6 @@
-BASBL Output
-================
-
-# Contents
+#### Contents
+ - [Output Fields](#output-fields)
  - [Termination messages](#termination-messages)
-
 
 The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https://github.com/basblsolver/test-problems/wiki/mb_1_1_08) using the outer tolerance 1e-3 and the inner tolerance 1e-5.
 
@@ -27,7 +24,7 @@ Iter    Fopt    fopt  (Xopt, Yopt)   ILB IUB  LB  UB  OVF   L  Li    GAMS  BASBL
 ================================================================================
 ```
 
-The output fields include:
+### Output Fields
 
    __Field__      | __Description__ | 
 ----------------- | ---------------- |
@@ -47,14 +44,21 @@ The output fields include:
 
 ### Termination Messages
 
-In addition to reporting nodeopt, upon termination, BARON will issue one of the following statements:
+`BASBL` will issue one of the following statements:
 
-*** Normal completion ***
+```
+*** Successful termination! ***
+```
+This is the most desirable termination status. The bilevel problem has been solved within tolerances in this case.
 
-This is the most desirable termination status. The problem has been solved within tolerances in this case. If BARON returns a code of -3, then no feasible solution exists.
+```
+*** Exceeded maximum number of iterations ***
+```
 
-*** Heuristic termination ***
+The global optimality is not guaranteed in this case. `BASBL` will terminate with this message when the __MaxIter__ criterion set by the user was reached.
 
-While global optimality is not guaranteed in this case, BARON will terminate with this message when (a) a feasible solution has been found and (b) the progress of lower/upper bounds satisfies the heuristic termination criterion set by the user through BARON's DeltaTerm option.
+```
+*** Failed ***
+```
 
-*** User did not provide appropriate variable bounds ***
+`BASBL` failed to find feasible/global solution. 
