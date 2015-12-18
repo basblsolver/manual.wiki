@@ -55,7 +55,7 @@ This is the most desirable termination status. The bilevel problem has been solv
 *** Exceeded maximum number of iterations ***
 ```
 
-The global optimality is not guaranteed in this case. `BASBL` will terminate with this message when the __MaxIter__ criterion set by the user was reached.
+The global optimality is not guaranteed in this case. `BASBL` will terminate with this message when the `--basbl_iter_limit` criterion set by the user was reached.
 
 ```
 *** Failed ***
