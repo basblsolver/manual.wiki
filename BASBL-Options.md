@@ -7,7 +7,7 @@ In `MINOTAUR` toolkit options (see [Minotaur_Options](https://wiki.mcs.anl.gov/m
 #### `BASBL` Options
 
   __Option__             |  __Description__                                 | __Default__  |
------------------------- | ---------------------------------                | ------------ |
+------------------------ | -------------------------------------------------| ------------ |
 --basbl_outer_tol        | Outer optimality tolerance                       | 1e-3
 --basbl_inner_tol        | Inner optimality tolerance                       | 1e-5
 --basbl_global_solver    | Global NLP solver                                | GAMS/BARON
@@ -15,5 +15,5 @@ In `MINOTAUR` toolkit options (see [Minotaur_Options](https://wiki.mcs.anl.gov/m
 --basbl_branching_rule   | Branching variable selection strategy            | YX
 --basbl_selection_rule   | Node selection rule                              | Best Fl-lf
 --basbl_iter_limit       | Maximum number of Branch-and-Sandwich iterations | 100
---basbl_ub_heuristics    |  heuristic local search options true/false       | true
+--basbl_ub_heuristics    | Use UB heuristic true/false                      | true
 --basbl_log_level        | Verbosity of Branch-and-Sandwich: 0-6            | 2
