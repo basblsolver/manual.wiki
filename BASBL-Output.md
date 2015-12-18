@@ -1,4 +1,8 @@
-[Termination messages](#termination)
+BASBL Output
+================
+
+# Contents
+ - [Termination messages](#termination-messages)
 
 
 The `BASBL` log output below is obtained for the bilevel model [mb_1_1_08](https://github.com/basblsolver/test-problems/wiki/mb_1_1_08) using the outer tolerance 1e-3 and the inner tolerance 1e-5.
@@ -41,7 +45,7 @@ The output fields include:
    GAMS           | CPU time reported by GAMS solvers'
    BASBL          | the total sum spent on GAMS and running the main BASBL program
 
-# Termination
+### Termination Messages
 
 In addition to reporting nodeopt, upon termination, BARON will issue one of the following statements:
 
