@@ -2,4 +2,4 @@ The `BASBL` options allow the user to control termination tolerances, branching 
 
 #### Options Style
 
-All options by default are specified as `option-name` and `option-value` pairs. e.g. `--basbl_iter_limit 100` sets the option-name `--basbl_iter_limit` to a value of `100`. The option-names are __case insensitive__. So '--bnb_time_limit 200', '--BNB_time_limit 200', '--bnb_TIME_LIMIT 200' are all equivalent. Option values on the other hand, are case sensitive. So '--nlp_engine IPOPT', is different from '--nlp_engine ipopt'.
+In `MINOTAUR` toolkit options (see [Minotaur_Options](https://wiki.mcs.anl.gov/minotaur/index.php/Minotaur_Options)) by default are specified as `option-name` and `option-value` pairs. e.g. `--basbl_iter_limit 100` sets the option-name `--basbl_iter_limit` to a value of `100`. The option-names are __case insensitive__. So `--basbl_iter_limit 100`, `--BASBL_iter_limit 100`, `--basbl_ITER_LIMIT 100` are __all equivalent__. Option values on the other hand, are case sensitive. So `--basbl_global_solver BARON`, is different from `--basbl_global_solver baron`.
